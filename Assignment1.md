@@ -11,4 +11,5 @@ test_write_text.c : 파일안에 내용물을 적기위한 여러가지 방법�
 
 ###### Code Address
 > https://github.com/kanghansung/sp2019/tree/master/Assignment1
-
+![설계이미지](https://github.com/kanghansung/sp2019/blob/master/Assignment1/SystemProgramming1.jpeg "설계이미지"
+)
