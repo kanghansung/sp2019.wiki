@@ -1,6 +1,6 @@
-#### SystemProgramming First Assignment  
+# SystemProgramming First Assignment  
 
-# 들어오는 매개 변수에 따라 역할이 달라 지는 함수  
+### 들어오는 매개 변수에 따라 역할이 달라 지는 함수  
 * 1개 : 폴더형성  
 * 2개 : 폴더형성 후, 파일 생성  
 * 3개 : 폴더형성 후, 파일 생성 및 내용 적기  
